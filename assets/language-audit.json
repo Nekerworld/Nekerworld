@@ -128,11 +128,11 @@
       "included_files": 4,
       "included_bytes": 20439,
       "excluded_files": 80,
-      "excluded_bytes": 2708187,
+      "excluded_bytes": 2708101,
       "reasons": {
         "dependency/build/cache": 2648,
         "non-source/unsupported": 28510,
-        "repository exclusion": 2677029
+        "repository exclusion": 2676943
       },
       "languages": {
         "HTML": 844,
@@ -308,6 +308,19 @@
         "Python": 77916
       }
     },
+    "Nekerworld/ssafyrace": {
+      "included_files": 11,
+      "included_bytes": 132452,
+      "excluded_files": 18,
+      "excluded_bytes": 7671,
+      "reasons": {
+        "non-source/unsupported": 7671,
+        "duplicate blob": 0
+      },
+      "languages": {
+        "Python": 132452
+      }
+    },
     "Nekerworld/Techeer_Personal": {
       "included_files": 0,
       "included_bytes": 0,
@@ -388,7 +401,7 @@
     "JavaScript": 6326313,
     "CSS": 289473,
     "HTML": 354106,
-    "Python": 7565471,
+    "Python": 7697923,
     "C#": 309451,
     "Vue": 2279952,
     "SQL": 3118,
@@ -401,5 +414,5 @@
     "Kotlin": 53,
     "Dart": 821190
   },
-  "included_repositories": 21
+  "included_repositories": 22
 }
