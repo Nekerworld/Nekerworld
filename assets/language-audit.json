@@ -126,7 +126,7 @@
     },
     "Nekerworld/Nekerworld": {
       "included_files": 4,
-      "included_bytes": 20395,
+      "included_bytes": 20439,
       "excluded_files": 80,
       "excluded_bytes": 2708187,
       "reasons": {
@@ -136,7 +136,7 @@
       },
       "languages": {
         "HTML": 844,
-        "Python": 19551
+        "Python": 19595
       }
     },
     "Nekerworld/Orbis": {
@@ -229,45 +229,47 @@
       }
     },
     "Nekerworld/Solar-Atlas": {
-      "included_files": 194,
-      "included_bytes": 1027379,
-      "excluded_files": 8285,
-      "excluded_bytes": 1385326384,
+      "included_files": 969,
+      "included_bytes": 10084516,
+      "excluded_files": 11828,
+      "excluded_bytes": 1787133710,
       "reasons": {
-        "non-source/unsupported": 2087080,
-        "dependency/build/cache": 117284146,
+        "non-source/unsupported": 214155299,
+        "dependency/build/cache": 6795,
         "duplicate blob": 0,
-        "repository exclusion": 1265897681,
-        "dependency manifest": 57477
+        "repository exclusion": 1572913296,
+        "dependency manifest": 58320
       },
       "languages": {
-        "Python": 323683,
-        "HTML": 1304,
-        "JavaScript": 507012,
-        "Vue": 183662,
-        "CSS": 11718
+        "Python": 2885842,
+        "SQL": 3118,
+        "Shell": 1625,
+        "JavaScript": 5147286,
+        "HTML": 1358,
+        "Vue": 2013833,
+        "CSS": 31454
       }
     },
     "Nekerworld/SSAFY": {
-      "included_files": 253,
-      "included_bytes": 1207686,
-      "excluded_files": 9583,
-      "excluded_bytes": 3633600944,
+      "included_files": 331,
+      "included_bytes": 1629818,
+      "excluded_files": 9505,
+      "excluded_bytes": 3633178812,
       "reasons": {
         "non-source/unsupported": 332466758,
         "dependency/build/cache": 117287029,
         "notebook outputs/metadata": 168134,
         "repository exclusion": 3182650615,
-        "duplicate blob": 898012,
+        "duplicate blob": 475880,
         "dependency manifest": 114664,
         "generated/minified": 15732
       },
       "languages": {
-        "Python": 581088,
-        "HTML": 343689,
-        "Vue": 74069,
-        "JavaScript": 156952,
-        "CSS": 51319,
+        "Python": 772987,
+        "HTML": 344311,
+        "Vue": 116791,
+        "JavaScript": 332123,
+        "CSS": 63037,
         "C": 82,
         "C++": 101,
         "TypeScript": 42,
@@ -383,12 +385,14 @@
     }
   },
   "totals": {
-    "JavaScript": 1510868,
-    "CSS": 258019,
-    "HTML": 353430,
-    "Python": 4811369,
+    "JavaScript": 6326313,
+    "CSS": 289473,
+    "HTML": 354106,
+    "Python": 7565471,
     "C#": 309451,
-    "Vue": 407059,
+    "Vue": 2279952,
+    "SQL": 3118,
+    "Shell": 1625,
     "C": 115067,
     "C++": 147335,
     "TypeScript": 42,
