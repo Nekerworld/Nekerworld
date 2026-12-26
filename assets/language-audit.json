@@ -128,11 +128,11 @@
       "included_files": 4,
       "included_bytes": 20439,
       "excluded_files": 80,
-      "excluded_bytes": 2708406,
+      "excluded_bytes": 2708413,
       "reasons": {
         "dependency/build/cache": 2648,
         "non-source/unsupported": 28510,
-        "repository exclusion": 2677248
+        "repository exclusion": 2677255
       },
       "languages": {
         "HTML": 844,
